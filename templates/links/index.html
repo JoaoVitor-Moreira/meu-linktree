@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <link rel="stylesheet" href="{% static 'style/style.css' %}">
+</head>
+<body>
+    <header>
+        <img src="static/assets/img" alt="Foto do usuário">
+        <h1>Seu nome</h1>
+        <p>Descrição</p>
+    </header>
+    <section>
+        <a href="https://online.maapp.com.br/helenasnails" target="_blank" alt="Agenda">Agenda</a>
+        <a href="https://www.instagram.com/helena_snails" target ="_blank" alt="instagram">Instagram</a>
+        <button onclick="abrirPainel('https://www.canva.com/design/DAHZ5JS8dLM/LI3CZvosotobzW-g8l1Fcw/view?utlId=h3c60af3ed0')">Tabela de preços</button>
+
+        <script>
+        function abrirPainel(url) {
+        window.open(url, 'painelExterno');
+        }
+        </script>
+
+    </section>
+
+</body>
+</html>
